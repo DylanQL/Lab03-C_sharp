@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab03-C_sharp", "Lab03-C_sharp\Lab03-C_sharp.csproj", "{7352871A-6C96-43B4-82AD-AE99E6369A9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfApp", "WpfApp\WpfApp.csproj", "{C0989868-8CDE-4068-B7EC-3773C726CABC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7352871A-6C96-43B4-82AD-AE99E6369A9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7352871A-6C96-43B4-82AD-AE99E6369A9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7352871A-6C96-43B4-82AD-AE99E6369A9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7352871A-6C96-43B4-82AD-AE99E6369A9C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0989868-8CDE-4068-B7EC-3773C726CABC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0989868-8CDE-4068-B7EC-3773C726CABC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0989868-8CDE-4068-B7EC-3773C726CABC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0989868-8CDE-4068-B7EC-3773C726CABC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E60013F-019A-4B6D-9898-94461B75F2FF}
+	EndGlobalSection
+EndGlobal
